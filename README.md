@@ -1,20 +1,6 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+This project is a software-only Static Timing Analysis (STA) prototype designed to analyze the timing behavior of digital semiconductor circuits.
 
-# Run and deploy your AI Studio app
+The tool simulates how industry EDA tools (like Synopsys PrimeTime and Cadence Tempus) evaluate whether a circuit meets its clock timing constraints. It computes arrival times, required times, slack, identifies critical paths, and detects setup/hold violations.
 
-This contains everything you need to run your app locally.
+An AI-assisted analysis layer is included to predict high-risk timing paths, while keeping the core STA logic fully deterministic and correct.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1AA9DHnS3DD_kOA1GMMQDaL_ZlytaH5Rk
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
