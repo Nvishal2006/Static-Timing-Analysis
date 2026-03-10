@@ -1,5 +1,0 @@
-{
-  "name": "Lumina STA - Static Timing Analysis",
-  "description": "An interactive, industry-inspired Static Timing Analysis (STA) prototype for digital semiconductor circuits. visualize critical paths, analyze timing violations, and get AI-powered insights.",
-  "requestFramePermissions": []
-}
